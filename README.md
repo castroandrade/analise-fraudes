@@ -20,4 +20,6 @@ O objetivo foi investigar as características das transações fraudulentas em c
 
 
 Link para o dataset: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+
 Link para o colab: https://colab.research.google.com/drive/1uhGa1Mzk914BUpvQPCJ7pY408Y2uoAAt?usp=sharing
+
