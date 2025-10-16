@@ -18,4 +18,6 @@ O objetivo foi investigar as características das transações fraudulentas em c
 2.  Transações fraudulentas, em sua maioria, envolvem valores monetários mais baixos.
 3.  Existem padrões temporais na ocorrência de fraudes.
 
+
 Link para o dataset: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+Link para o colab: https://colab.research.google.com/drive/1uhGa1Mzk914BUpvQPCJ7pY408Y2uoAAt?usp=sharing
